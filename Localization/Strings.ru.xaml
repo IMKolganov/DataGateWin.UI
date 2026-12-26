@@ -112,6 +112,16 @@
     <sys:String x:Key="Login_Status_Cancelled">Вход отменён.</sys:String>
     <sys:String x:Key="Login_Status_Failed">Не удалось войти.</sys:String>
     <sys:String x:Key="Login_Status_FailedFmt">Ошибка входа: {0}</sys:String>
+    <sys:String x:Key="Login_Totp_Title">Код аутентификатора</sys:String>
+    <sys:String x:Key="Login_Totp_Lead">Введите 6-значный код из приложения-аутентификатора, чтобы завершить вход.</sys:String>
+    <sys:String x:Key="Login_Totp_LeadNamedFmt">Здравствуйте, {0}. Введите 6-значный код из приложения-аутентификатора.</sys:String>
+    <sys:String x:Key="Login_Totp_CodePlaceholder">000000</sys:String>
+    <sys:String x:Key="Login_Totp_Verify">Подтвердить и войти</sys:String>
+    <sys:String x:Key="Login_Totp_Back">Назад ко входу</sys:String>
+    <sys:String x:Key="Login_Totp_Status_EnterCode">Требуется двухфакторная аутентификация.</sys:String>
+    <sys:String x:Key="Login_Totp_Status_Verifying">Проверка кода…</sys:String>
+    <sys:String x:Key="Login_Totp_Error_CodeRequired">Введите корректный 6-значный код.</sys:String>
+    <sys:String x:Key="Login_Totp_ChallengeExpired">Сессия подтверждения истекла. Войдите через Google снова.</sys:String>
     <sys:String x:Key="Login_Status_NotSignedIn">Вы не вошли в аккаунт.</sys:String>
     <sys:String x:Key="Login_Status_OpeningBrowser">Открытие браузера…</sys:String>
     <sys:String x:Key="Login_Status_SignedInFmt">Вошли как {0}.</sys:String>
@@ -134,6 +144,8 @@
     <sys:String x:Key="Msg_UpdateErrorBody">Доступно новое обновление, но компонент обновления не найден.&#x0a;&#x0a;Переустановите приложение или обратитесь в поддержку.</sys:String>
     <sys:String x:Key="Msg_UpdateErrorTitle">Ошибка обновления</sys:String>
     <sys:String x:Key="Msg_EngineMissingTitle">Компонент движка не найден</sys:String>
+    <sys:String x:Key="Msg_ClientOutdatedTitle">Требуется обновление</sys:String>
+    <sys:String x:Key="Msg_ClientOutdatedBody">Эта версия DataGate больше не поддерживается сервером. Обновите приложение.</sys:String>
     <sys:String x:Key="Msg_EngineMissingBodyWithInstaller">Не найден VPN-движок (engine.exe). Переустановите DataGate.&#x0a;&#x0a;Страница загрузки: {0}&#x0a;&#x0a;Да — запустить установщик рядом с приложением (рекомендуется).&#x0a;Нет — открыть страницу загрузки в браузере.&#x0a;Отмена — закрыть сообщение.</sys:String>
     <sys:String x:Key="Msg_EngineMissingBodyNoInstaller">Не найден VPN-движок (engine.exe). Переустановите DataGate.&#x0a;&#x0a;Страница загрузки: {0}&#x0a;&#x0a;Открыть страницу загрузки в браузере?</sys:String>
     <sys:String x:Key="Home_Status_EngineMissing">Не подключено — нужна переустановка (нет движка)</sys:String>

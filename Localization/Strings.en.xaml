@@ -199,6 +199,8 @@
     <sys:String x:Key="Msg_UpdateErrorTitle">Update error</sys:String>
 
     <sys:String x:Key="Msg_EngineMissingTitle">Engine not found</sys:String>
+    <sys:String x:Key="Msg_ClientOutdatedTitle">Update required</sys:String>
+    <sys:String x:Key="Msg_ClientOutdatedBody">This version of DataGate is no longer supported by the server. Please update the app.</sys:String>
     <sys:String x:Key="Msg_EngineMissingBodyWithInstaller">The VPN engine (engine.exe) is missing. Reinstall DataGate to restore it.&#x0a;&#x0a;Download page: {0}&#x0a;&#x0a;Yes — run the installer bundled with this app (recommended).&#x0a;No — open the download page in your browser.&#x0a;Cancel — close this message.</sys:String>
     <sys:String x:Key="Msg_EngineMissingBodyNoInstaller">The VPN engine (engine.exe) is missing. Please reinstall DataGate.&#x0a;&#x0a;Download page: {0}&#x0a;&#x0a;Open the download page in your browser now?</sys:String>
     <sys:String x:Key="Home_Status_EngineMissing">Idle — reinstall required (engine missing)</sys:String>
@@ -237,6 +239,16 @@
     <sys:String x:Key="Login_Status_SignedInFmt">Signed in as {0}.</sys:String>
     <sys:String x:Key="Login_Status_Cancelled">Sign-in cancelled.</sys:String>
     <sys:String x:Key="Login_Status_FailedFmt">Sign-in failed: {0}</sys:String>
+    <sys:String x:Key="Login_Totp_Title">Authenticator code</sys:String>
+    <sys:String x:Key="Login_Totp_Lead">Enter the 6-digit code from your authenticator app to finish signing in.</sys:String>
+    <sys:String x:Key="Login_Totp_LeadNamedFmt">Hi {0}. Enter the 6-digit code from your authenticator app.</sys:String>
+    <sys:String x:Key="Login_Totp_CodePlaceholder">000000</sys:String>
+    <sys:String x:Key="Login_Totp_Verify">Verify and sign in</sys:String>
+    <sys:String x:Key="Login_Totp_Back">Back to sign in</sys:String>
+    <sys:String x:Key="Login_Totp_Status_EnterCode">Two-factor authentication required.</sys:String>
+    <sys:String x:Key="Login_Totp_Status_Verifying">Verifying authenticator code…</sys:String>
+    <sys:String x:Key="Login_Totp_Error_CodeRequired">Enter a valid 6-digit authenticator code.</sys:String>
+    <sys:String x:Key="Login_Totp_ChallengeExpired">This sign-in challenge expired. Sign in with Google again.</sys:String>
 
     <sys:String x:Key="FirstRun_Title">Connection setup</sys:String>
     <sys:String x:Key="FirstRun_Subtitle">Enter your DataGate API URL and Google OAuth client ID. Values are saved to appsettings.json next to the application.</sys:String>
